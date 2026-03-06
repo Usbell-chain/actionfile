@@ -1,0 +1,5 @@
+{
+  "scripts": {
+    "hello2": "echo 'hello'"
+  }
+}
